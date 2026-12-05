@@ -47,11 +47,11 @@ Source: `C:\Users\Daniel\Downloads\Resume (Engineering) (3).pdf`
 
 **Projects**
 - Automatic Dog Feeder (Fall 2025) — led mechanical design of a smart pet feeder using force sensors and control algorithms for portion size; modeled all components in Fusion 360; combined 3D printing, laser cutting, and assembly.
-- Electric Skateboard (Spring 2025) no longer appears on the latest resume (v3) — dropped from the site. If Daniel wants it back, it was: collaborated on design/assembly of an electric skateboard prototype; proposed a gear-chain drivetrain repurposing bicycle parts; contributed to mechanical assembly and woodworking.
+- Electric Skateboard (Spring 2025) — collaborated on design/assembly of an electric skateboard prototype; proposed a gear-chain drivetrain repurposing bicycle parts; contributed to mechanical assembly and woodworking. Dropped from resume v3's PROJECTS list, but Daniel asked (2026-12-04) to keep it on the site regardless — it stays even though it's no longer on the current resume PDF.
 
 **Skills**
 - Technical: Excel, Java, Python, Fusion 360, Autodesk Inventor, Onshape, SOLIDWORKS (replaces AutoCAD as of resume v3), 3D printing, laser cutting, mechanical assembly.
-- Languages: English, Mandarin Chinese, Shanghainese. Note: an earlier resume version omitted Shanghainese (CLAUDE.md previously recorded that as a "confirmed correction"); resume v3 reinstated it, so the site now lists all three again.
+- Languages: Fluent in English and Mandarin Chinese. Resume v3 briefly reinstated "Shanghainese" (an earlier version had dropped it); Daniel confirmed (2026-12-04) to leave it off the site.
 
 No testimonials or press on hand — do not fabricate either. Photos are
 added as Daniel supplies them (see Capabilities and Constraints); still
