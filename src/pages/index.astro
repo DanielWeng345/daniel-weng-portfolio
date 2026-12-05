@@ -36,6 +36,12 @@ const experience = [
       "My work included evaluating mounting configurations, diagnosing mechanical and integration issues across two robotic arm systems, and supporting hardware-selection decisions for field deployment.",
       "I also worked on adapting the mounting interface to accommodate a larger robotic arm while maintaining compatibility with the existing platform.",
     ],
+    publication: {
+      citation: "Yang, L., Hou, Y., Tang, Y., Li, J., Weng, D., Werner, B., & Ames, A. (2026).",
+      title: "CSF: Contextual Safety Filtering for Motion Generators",
+      venue: "SPAIS Workshop at CoRL 2026 (Accepted)",
+      href: "https://openreview.net/forum?id=3JBlFVMN3L",
+    },
   },
   {
     tabLabel: "Cypress Envirosystems",
@@ -98,17 +104,6 @@ const projects = [
       "Optimized feeding mechanisms to minimize pet food waste and reduce the risk of pet obesity through precise portion calibration.",
     ],
   },
-  {
-    name: "Electric Skateboard",
-    date: "Spring 2025",
-    qty: "02",
-    material: "Drivetrain · Frame · Assembly",
-    bullets: [
-      "Collaborated on the design and assembly of an electric skateboard prototype focused on improving load distribution and drivetrain efficiency.",
-      "Proposed and developed a gear-chain drivetrain using repurposed bicycle gears and chains to transfer torque from the motor to an auxiliary axle, addressing structural load limitations.",
-      "Assisted in mechanical assembly and woodworking, ensuring frame integrity and component alignment during prototyping.",
-    ],
-  },
 ];
 
 const education = [
@@ -127,7 +122,7 @@ const education = [
 const skillGroups = [
   {
     label: "CAD / Design",
-    items: ["Fusion 360", "Onshape", "Autodesk Inventor", "AutoCAD"],
+    items: ["Fusion 360", "Autodesk Inventor", "Onshape", "SOLIDWORKS"],
   },
   {
     label: "Fabrication",
@@ -139,13 +134,13 @@ const skillGroups = [
   },
   {
     label: "Languages",
-    items: ["English (fluent)", "Mandarin Chinese (fluent)"],
+    items: ["English (fluent)", "Mandarin Chinese (fluent)", "Shanghainese"],
   },
 ];
 
 const toc = [
   { n: "01", label: "Experience", desc: "Caltech & Cypress Envirosystems roles", href: "#experience" },
-  { n: "02", label: "Other Projects", desc: "Dog feeder & electric skateboard builds", href: "#projects" },
+  { n: "02", label: "Other Projects", desc: "Automatic dog feeder build", href: "#projects" },
   { n: "03", label: "Education", desc: "NYU Tandon, B.S. Mechanical Engineering", href: "#education" },
   { n: "04", label: "Skills", desc: "CAD, fabrication, and software tools", href: "#skills" },
   { n: "05", label: "Contact", desc: "Email and LinkedIn", href: "#contact" },
@@ -181,7 +176,7 @@ const toc = [
       Mono (labels, tabular data, dimension figures). Hairline dividers with
       arrowhead terminators; numbered part callouts; GD&T-style frames.
       STORY: A recruiter sees hands-on mechanical proof (Caltech, Cypress,
-      two built projects) framed as a spec sheet, not a summary: CAD and
+      a built project) framed as a spec sheet, not a summary: CAD and
       fabrication skill legible in seconds.
       FIRST VIEWPORT: Title block header (name as DWG title) over a hero with
       an authored exploded-fastener SVG (bracket/washer/bolt, blue leader
@@ -270,6 +265,16 @@ const toc = [
                   <ul>
                     {e.bullets.map((b) => <li>{b}</li>)}
                   </ul>
+                  {e.publication && (
+                    <p class="card__pub">
+                      <span class="card__pub-label">Publication</span>
+                      {e.publication.citation}{" "}
+                      <a class="card__pub-link" href={e.publication.href} target="_blank" rel="noopener">
+                        {e.publication.title}
+                      </a>{" "}
+                      — {e.publication.venue}
+                    </p>
+                  )}
                 </div>
                 <div class="card__figures">
                   {e.figs.map((fig) => (
@@ -1010,6 +1015,37 @@ const toc = [
         position: absolute;
         left: 0;
         color: var(--ink-faint);
+      }
+
+      .card__pub {
+        margin: 1rem 0 0;
+        padding-top: 0.9rem;
+        border-top: 1px dashed var(--line);
+        font-size: 0.88rem;
+        color: var(--ink-faint);
+        font-style: italic;
+      }
+
+      .card__pub-label {
+        display: block;
+        font-family: var(--mono);
+        font-size: 0.68rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent);
+        font-style: normal;
+        margin-bottom: 0.3rem;
+      }
+
+      .card__pub-link {
+        font-style: normal;
+        text-decoration: none;
+        border-bottom: 1px solid var(--accent);
+        color: var(--ink-dim);
+      }
+
+      .card__pub-link:hover {
+        color: var(--accent);
       }
 
       /* ---------- experience: feature-weight section ---------- */

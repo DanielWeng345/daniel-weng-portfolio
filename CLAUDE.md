@@ -119,13 +119,18 @@ report the file as perfectly valid. Cypress's figures are CAD/spreadsheet
 screenshots (PNG).
 
 All page content (name, dates, bullet points, skills) is sourced from
-`Resume (Engineering).pdf` (originally at
-`C:\Users\Daniel\Downloads\Resume (Engineering).pdf`), transcribed
-verbatim into the frontmatter data arrays in `index.astro` — do not invent
-or embellish facts there; update PRODUCT.md's "Evidence on Hand" section
-first if the underlying facts change, then sync `index.astro`. One
-confirmed correction since the original transcription: languages is
-"Mandarin Chinese," not "Shanghainese."
+`Resume (Engineering).pdf` (latest known copy at
+`C:\Users\Daniel\Downloads\Resume (Engineering) (3).pdf`, synced 2026-12-04),
+transcribed verbatim into the frontmatter data arrays in `index.astro` — do
+not invent or embellish facts there; update PRODUCT.md's "Evidence on Hand"
+section first if the underlying facts change, then sync `index.astro`.
+Resume v3 reinstated "Shanghainese" under Languages (an earlier version had
+dropped it); it swapped AutoCAD for SOLIDWORKS under CAD skills; it added a
+co-authored publication (CSF: Contextual Safety Filtering for Motion
+Generators, SPAIS Workshop at CoRL 2026) under the Caltech entry, rendered
+via `experience[i].publication` and `.card__pub`; and it no longer lists the
+Electric Skateboard project, which was removed from Other Projects (see
+PRODUCT.md for the dropped bullet text if it needs to come back).
 
 The visual direction (graphite ground, electric-blue accent, Archivo +
 JetBrains Mono type, "engineering drawing sheet" metaphor: title block, BOM

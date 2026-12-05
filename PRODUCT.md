@@ -35,23 +35,23 @@ Visitors are typically recruiters/hiring managers skimming briefly, often arrivi
 - No existing logo or visual brand system.
 
 ## Evidence on Hand
-Source: `C:\Users\Daniel\Downloads\Resume (Engineering).pdf`
+Source: `C:\Users\Daniel\Downloads\Resume (Engineering) (3).pdf`
 
 **Education**
 - New York University, Tandon School of Engineering — B.S. Mechanical Engineering, Sept. 2025–Present
 - Basis Chandler, Chandler, AZ — Diploma, May 2025
 
 **Experience**
-- Undergraduate Research Assistant, California Institute of Technology, Jul. 2026–Aug. 2026 — supported development of a robotic quadruped deploying environmental sensors in Antarctica; tested mechanical mounting configurations for robotic arms; ran diagnostic testing on two robotic arm systems.
+- Undergraduate Research Assistant, California Institute of Technology, Jul. 2026–Aug. 2026 — supported development of a robotic quadruped deploying environmental sensors in Antarctica; tested mechanical mounting configurations for robotic arms; ran diagnostic testing on two robotic arm systems. Co-authored publication: Yang, L., Hou, Y., Tang, Y., Li, J., Weng, D., Werner, B., & Ames, A. (2026). "CSF: Contextual Safety Filtering for Motion Generators," SPAIS Workshop at CoRL 2026 (Accepted). https://openreview.net/forum?id=3JBlFVMN3L
 - Engineering Intern, Cypress Envirosystems (Remote), Sept. 2025–Dec. 2025 — redesigned housing for a wireless gauge reader to accommodate new rotary dampers; resolved hinge fitment issues via test plates; performed tolerance stack-up analyses.
 
 **Projects**
 - Automatic Dog Feeder (Fall 2025) — led mechanical design of a smart pet feeder using force sensors and control algorithms for portion size; modeled all components in Fusion 360; combined 3D printing, laser cutting, and assembly.
-- Electric Skateboard (Spring 2025) — collaborated on design/assembly of an electric skateboard prototype; proposed a gear-chain drivetrain repurposing bicycle parts; contributed to mechanical assembly and woodworking.
+- Electric Skateboard (Spring 2025) no longer appears on the latest resume (v3) — dropped from the site. If Daniel wants it back, it was: collaborated on design/assembly of an electric skateboard prototype; proposed a gear-chain drivetrain repurposing bicycle parts; contributed to mechanical assembly and woodworking.
 
 **Skills**
-- Technical: Excel, Java, Python, Fusion 360, Onshape, Autodesk Inventor, AutoCAD, 3D printing, laser cutting, mechanical assembly.
-- Languages: Fluent in English and Mandarin Chinese.
+- Technical: Excel, Java, Python, Fusion 360, Autodesk Inventor, Onshape, SOLIDWORKS (replaces AutoCAD as of resume v3), 3D printing, laser cutting, mechanical assembly.
+- Languages: English, Mandarin Chinese, Shanghainese. Note: an earlier resume version omitted Shanghainese (CLAUDE.md previously recorded that as a "confirmed correction"); resume v3 reinstated it, so the site now lists all three again.
 
 No testimonials or press on hand — do not fabricate either. Photos are
 added as Daniel supplies them (see Capabilities and Constraints); still
